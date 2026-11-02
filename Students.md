@@ -178,6 +178,11 @@ Dr. Maria on supernova cosmology to investigate the Hublle tension problem.
 > Hi, I am Ritik Kumar, and I am a 5th-year BS-MS student in Physics (as of 2026) at the Indian Institute of Science, Bengaluru, India. I have been working with Maria since March 2025 on the reconstruction of Gamma-Ray Burst light curves using machine learning and polynomial models. We have published one paper together, and one paper and one conference proceeding are currently under review. In particular, I have worked on developing machine learning models from scratch and testing uncertainties, validations.
 [Read Ritik's testimonial about his working experience with Maria](https://github.com/SLAC-Gamma-Rays/MariaDainotti.github.io/blob/main/_assets/Ritik_Kumar_Testimonial.pdf)
 
+## 🟢 Avik Banerjee
+@@center ![](/assets/Avik_photo.jpg) @@  
+> Hi, I am Avik Banerjee and I hold an M.Sc. degree in Physics from the University of Burdwan, India. I have been working under the guidance of Prof. Maria Giovanna Dainotti for more than a year. Recently, our paper on the Hubble tension was published in the Astrophysical Journal (ApJ), marking my first publication. We are currently collaborating on another paper investigating the redshift dependence of the equation-of-state parameter (w).
+[Read Avik's testimonial about his working experience with Maria](https://github.com/SLAC-Gamma-Rays/MariaDainotti.github.io/blob/main/_assets/Testimonial_Avik.pdf)
+
 # High School students
 
 ## 🟢 Leonardo C. Zambrano Tapia
