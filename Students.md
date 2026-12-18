@@ -34,10 +34,10 @@ tags = ["syntax", "code"]
 > Hi, I’m Ayush Garg, a final-year PhD student at IIT Indore, India, working under the supervision of Dr. Amit Shukla. My journey with Prof. Maria Giovanna Dainotti began in late 2024, marking a significant turning point in both my academic and personal growth. With her I gained a lot of experience and continued to be working with her in many more projects ahead.
 [Read Ayush's letter about his working experience with Maria](https://github.com/SLAC-Gamma-Rays/MariaDainotti.github.io/blob/main/_assets/Ayush_Garg_testimonial.pdf)
 
-<!-- ## 🟢 Dhruv Bal
+## 🟢 Dhruv Bal
 @@center ![](/assets/Dhruv.jpg) @@
-<!-- > Hi, I’m Dhruv Bal, a PhD student at Clemson University, USA. My journey with Prof. Maria Giovanna Dainotti began in late 2024, marking a significant turning point in both my academic and personal growth. With her I gained a lot of experience and continued to be working with her in many more projects ahead. -->
-<!-- [Read Dhruv's letter about his working experience with Maria](https://github.com/SLAC-Gamma-Rays/MariaDainotti.github.io/blob/main/_assets/Appreciation_Letter_Dhruv.pdf) --> -->
+> My name is Dhruv S. Bal, and I recently completed my Ph.D. in Physics at Clemson University, USA. My research focuses on gamma-ray bursts (GRBs), particularly their prompt emission, polarization properties, and cosmological evolution. Since 2024, I have collaborated with Dr. Maria Dainotti and her research group on GRB rate-density evolution, machine-learning applications, and multi-wavelength correlation studies. Our collaboration has resulted in four publications, including one first-author paper and three co-authored papers, with additional projects underway. Working with Maria has been a rewarding experience, and I particularly admire her enthusiasm for research and dedication to mentorship.
+[Read Dhruv's letter about his working experience with Maria](https://github.com/SLAC-Gamma-Rays/MariaDainotti.github.io/blob/main/_assets/Appreciation_Letter_Dhruv.pdf)
 
 # Project Students
 
